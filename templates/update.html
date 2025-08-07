@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+
+{% block tiltle %} update {% endblock tiltle %} 
+
+{% block bgcolor %}
+lavender
+{% endblock bgcolor %}
+
+{% block content %}
+<form action="" method="post">
+    <label for="n">name:</label>
+    <input type="text" name="n" required value="{{ st.name }}"><br><br>
+    <label for="family">family:</label>
+    <input type="text" name="f" required required value="{{ st.family }}"><br><br>
+    <input type="submit" value="update">
+</form>
+{% endblock content %}
